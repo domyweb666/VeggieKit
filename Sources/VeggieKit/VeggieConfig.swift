@@ -116,7 +116,7 @@ public struct VeggieApp: Identifiable {
     public static let family: [VeggieApp] = [
         VeggieApp(slug: "qieji", name: "茄記", tagline: "想到就記", appStoreID: "6829151838", webURL: nil),
         VeggieApp(slug: "doujian", name: "豆鍵", tagline: "字大鍵緊，少按錯的注音鍵盤", appStoreID: "6829152938", webURL: nil),
-        VeggieApp(slug: "suanrizi", name: "蒜日子", tagline: "手機上看得清楚的月曆", appStoreID: nil, webURL: nil),
+        VeggieApp(slug: "suanrizi", name: "蒜日子", tagline: "手機上看得清楚的月曆", appStoreID: "6835095023", webURL: nil),
         VeggieApp(slug: "rencan", name: "人蔘修煉", tagline: "量完體組成，看你練到哪個境界", appStoreID: nil, webURL: nil)
     ]
 
