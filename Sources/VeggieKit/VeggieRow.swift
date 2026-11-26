@@ -12,6 +12,8 @@ public struct VeggieRow: View {
     }
 
     @Environment(\.veggieStyle) private var style
+    /// 圖示欄跟著字級變寬，大字時圖示才不會比欄寬、貼到右邊的字（白菜記帳 2026-11-26 大字截圖）。
+    @ScaledMetric(relativeTo: .body) private var iconWidth: CGFloat = VeggieSpace.icon
     let icon: String
     let title: String
     let value: String?
@@ -34,7 +36,7 @@ public struct VeggieRow: View {
             Image(systemName: icon)
                 .font(style.body)
                 .foregroundStyle(destructive ? style.destructive : style.accent)
-                .frame(width: VeggieSpace.icon)
+                .frame(width: iconWidth)
                 .accessibilityHidden(true)
             Text(title)
                 .font(style.body)
@@ -73,6 +75,8 @@ public struct VeggieRow: View {
 /// 設定頁的開關列：圖示＋名稱＋開關
 public struct VeggieToggleRow: View {
     @Environment(\.veggieStyle) private var style
+    /// 圖示欄跟著字級變寬，大字時圖示才不會比欄寬、貼到右邊的字（白菜記帳 2026-11-26 大字截圖）。
+    @ScaledMetric(relativeTo: .body) private var iconWidth: CGFloat = VeggieSpace.icon
     let icon: String
     let title: String
     @Binding var isOn: Bool
@@ -88,7 +92,7 @@ public struct VeggieToggleRow: View {
             Image(systemName: icon)
                 .font(style.body)
                 .foregroundStyle(style.accent)
-                .frame(width: VeggieSpace.icon)
+                .frame(width: iconWidth)
                 .accessibilityHidden(true)
             Toggle(title, isOn: $isOn)
                 .font(style.body)
